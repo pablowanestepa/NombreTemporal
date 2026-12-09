@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ca">
+<html lang="ca" style="background-color: #051f2f; color: #ccc; font-family: Arial; font-size: 16px; margin: 30px;" >
     <head>
         <link rel="icon" type="image/ico" href="favicon.ico">
         <link rel="stylesheet" href="estils.css">
@@ -9,24 +9,127 @@
         <meta charset="UTF-8">
     </head>
     <body>
-        <header></header>
+        <nav>
+            <ul style="list-style-type: none;">
+                <li ><a href="#seccion1" style="color: #ccc;">Tipus d'intel·ligència artificial</a></li>
+                <li><a href="#seccion2" style="color: #ccc;">Deixa la teva valoració</a></li>
+            </ul>
+        </nav>
+        <header>
+            <img title="Imatge IA" alt="Imatge representativa de la intel·ligència artificial." src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMU4umNBxVvdzTDk0pHDV0Igy88s3qnBOzmPHMawhQzwjHjBJWw4rQHBqC&s=10" width="750" height="310">
+            <ul>
+                <li>IA orientada a disseny de contingut multimèdia</il>
+                <li>IA d'ús general/quotidià</il>
+                <li>"IA" antiga</il>
+            </ul>
+        </header>
         <main>
-            <section>
+            <section id="seccion1">
                 <h1>Tipus d'intel·ligència artificial</h1>
                 <article>
                     <h2>IA orientada a disseny de contingut multimèdia</h2>
                     <p>Aquesta IA es centra exclusivament en la creació de imatges, videos, fins i tot amb audio inclós, mitjançant descripcions facilitades per l'usuari i imatges d'exemple, principalment. Últimament, amb les novetats en la IA, es pot esperar una bona qualitat del contingut creat en IAs com <a href="https://kling.ai/" target="_blank">Kling AI</a>.</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr29AnoiIHJH-CTlK0cTnznE5FtoFoXkweqGzKpi_YxQ&s=10" alt="Logo de KlingAI" title="Logo de KlingAI" width="250" height="100">
                 </article>
                 <article>
                     <h2>IA d'ús general/quotidià</h2>
                     <p>Aquest tipus d'intel·ligència artificial les funcions de la IA anterior, amb una capacitat de resposta textual al que demani l'usuari. Pot cercar i destacar la informació pertinent. Una de les millors intel·ligències artificials d'ús general és <a href="https://chatgpt.com/" target="_blank">ChatGPT</a>.</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlmbog59iR9GTdcDRNcuNNXgzNl2ezCQ3fMO1Ypj6LyA&s=10" alt="Logo de ChatGPT" title="Logo de ChatGPT" width="250" height="100">
                 </article>
                 <article>
                     <h2>"IA" antiga</h2>
                     <p>Les "intel·ligències artificials" antigues tenien una capacitat de resposta molt pobre i il·lògica la majoria del temps. Un example d'això és <a href="https://cleverbot.com/" target="_blank">Cleverbot</a>.</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq9_8XXqeOH1XTEyeSHwWH8nZyqUKHGHEjeq2ZIn1cZg&s=10" alt="Logo de Cleverbot" title="Logo de Cleverbot" width="250" height="100">
                 </article>
+                <table>
+                    <tr>
+                        <th rowspan="2">Categoria</th>
+                        <th rowspan="2">Eina d'IA</th>
+                        <th>Plans disponibles</th>
+                    </tr>
+                    <tr>
+                        <th>Gratuït</th>
+                        <th>De pagament</th>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Text i codi</th>
+                        <td>ChatGPT</th>
+                        <td>Sí</th>
+                        <td>20 $/mes</th>
+                    </tr>
+                    <tr>
+                        <td>CleverBot</th>
+                        <td>Sí</th>
+                        <td>0 $/mes</th>
+                    </tr>
+                    <tr>
+                        <td>Imatges i videos</th>
+                        <td>Kling AI</th>
+                        <td>Parcialment</th>
+                        <td>10 $/mes</th>
+                    </tr>
+                </table>
             </section>
-            <section></section>
+            <section id="seccion2">
+                <h2>Deixa la teva valoració</h2>
+                <form action="emmagatzemar" method="post">
+                    <label for="nomIA">Nom: </label>
+                    <input type="text" name="nom" id="nomIA" placeholder="Escriu el teu nom">
+                    <br><br>
+                    <label for="emailIA">Correu electrònic: </label>
+                    <input type="email" name="email" id="emailIA" placeholder="exemple@gmail.com">
+                    <br><br>
+                    <label for="ia">Quina IA vols valorar?</label>
+                    <select name="ia" id="ia">
+                        <option name="ChatGPT">ChatGPT</option>
+                        <option name="KlingAI" selected>KlingAI</option>
+                        <option name="Cleverbot">Cleverbot</option>
+                    </select>
+                    <br><br><br>
+                    <label for="valoracióIA">Com valores aquesta IA?</label>
+                    <br><br>
+                    <input type="radio" name="valoracióIA" id="excelentIA">
+                    <label for="excelentIA">Excel·lent</label>
+                    <input type="radio" name="valoracióIA" id="bonaIA">
+                    <label for="bonaIA">Bona</label>
+                    <input type="radio" name="valoracióIA" id="millorableIA">
+                    <label for="millorableIA">Millorable</label>
+                    <br><br>
+                    <label for="comentariIA">Comentari: </label>
+                    <br><br>
+                    <textarea id="comentariIA" name="comentari" rows="4" cols="50" placeholder="Escriu aquí els teus comentaris..."></textarea>
+                    <br><br>
+                    <input type="checkbox" name="repNou" id="repNouIA">
+                    <label for="repNouIA">Vull rebre novetats sobre IA</label>
+                    <br><br>
+                    <input type="submit" value="Enviar">
+                </form>
+            </section>
+            <aside>
+                <h1>Les meves eines d'IA preferides</h1>
+                <ol>
+                    <li>ChatGPT - Molt bon ajudant a l'usuari en les seves tasques</li>
+                    <li>Canva AI - Perfecte per fer modificacions visuals específiques a imatges quan el temps no abunda</li>
+                    <li>Intel·ligències artificials integrades en programes de treball, com per exemple Copilot</li>
+                </ol>
+                <h1>Recomanacions per redactar bons prompts</h1>
+                <ul>
+                    <li>Deixar clar la instrucció que dones a la IA.</li>
+                    <li>Donar la màxima informació possible en el teu prompt per aconseguir una resposta la més acurada possible.</li>
+                    <li>Si és necessari, pots demanarli a la IA que s'informi més per internet, per aconseguir respostes més acurades sense tenir que escribir tota la informació possible.</li>
+                </ul>
+                <h1>Conceptes clau</h1>
+                <dl>
+                    <dl>Llenguatges de marques</dl>
+                    <dd>És com s'ha fet aquesta pàgina web. Hi han diferents llenguatges de marques: HTML, XML, XSD... Tenen diferents funcions, com la d'emmagatzemar dades, estructurar pàgines web, restringir qué pot estar en un camp...</dd>
+                    
+                    <dl>Intel·ligència artificial</dl>
+                    <dd>És el tòpic principal d'aquesta pàgina web. La intel·ligència artificial és un conjunt de programes per a generar textos i contingut amb els prompts dels usuaris.</dd>
+                    
+                    <dl>Prompt</dl>
+                    <dd>El text escrit que explica què demana l'usuari, que servirà com a instrucció per la intel·ligència artificial.</dd>
+                </dl>
+            </aside>
         </main>
         <footer></footer>
     </body>
